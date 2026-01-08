@@ -1,0 +1,30 @@
+Script started on 2025-10-06 14:32:23-04:00 [TERM="xterm-256color" TTY="/dev/pts/7" COLUMNS="141" LINES="20"]
+]0;22glj1@elec377-wedam-29: ~/elec377-wedam-29/lab2[01;32m22glj1@elec377-wedam-29[00m:[01;34m~/elec377-wedam-29/lab2[00m$ ./shell
+%> /usr/bin/echo Hello ELEC377
+3
+0: /usr/bin/echo
+1: Hello
+2: ELEC377
+3: (nil)
+Hello ELEC377
+%> /usr/bin/ps
+1
+0: /usr/bin/ps
+1: (nil)
+    PID TTY          TIME CMD
+  98188 pts/9    00:00:00 bash
+  98218 pts/9    00:00:00 shell
+  98275 pts/9    00:00:00 ps
+%> /usr/bin/whoami
+1
+0: /usr/bin/whoami
+1: (nil)
+22glj1
+%> exit
+1
+0: exit
+1: (nil)
+]0;22glj1@elec377-wedam-29: ~/elec377-wedam-29/lab2[01;32m22glj1@elec377-wedam-29[00m:[01;34m~/elec377-wedam-29/lab2[00m$ exit
+exit
+
+Script done on 2025-10-06 14:32:54-04:00 [COMMAND_EXIT_CODE="0"]

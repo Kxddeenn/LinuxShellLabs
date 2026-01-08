@@ -1,0 +1,6 @@
+3/3 Documentation of the problem
+3/3 Code solution
+2/2 Clarity of code
+2/2 Testing
+
+10/10 Good job, very detailed testing.

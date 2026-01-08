@@ -1,0 +1,114 @@
+    PID USER        VSZ COMMAND         COMMAND
+      1 root     169600 systemd         /sbin/init
+      2 root          0 kthreadd        [kthreadd]
+      3 root          0 rcu_gp          [rcu_gp]
+      4 root          0 rcu_par_gp      [rcu_par_gp]
+      6 root          0 kworker/0:0H-kb [kworker/0:0H-kblockd]
+      8 root          0 mm_percpu_wq    [mm_percpu_wq]
+      9 root          0 ksoftirqd/0     [ksoftirqd/0]
+     10 root          0 rcu_sched       [rcu_sched]
+     11 root          0 migration/0     [migration/0]
+     12 root          0 idle_inject/0   [idle_inject/0]
+     14 root          0 cpuhp/0         [cpuhp/0]
+     15 root          0 kdevtmpfs       [kdevtmpfs]
+     16 root          0 netns           [netns]
+     17 root          0 rcu_tasks_kthre [rcu_tasks_kthre]
+     18 root          0 kauditd         [kauditd]
+     19 root          0 khungtaskd      [khungtaskd]
+     20 root          0 oom_reaper      [oom_reaper]
+     21 root          0 writeback       [writeback]
+     22 root          0 kcompactd0      [kcompactd0]
+     23 root          0 ksmd            [ksmd]
+     24 root          0 khugepaged      [khugepaged]
+     70 root          0 kintegrityd     [kintegrityd]
+     71 root          0 kblockd         [kblockd]
+     72 root          0 blkcg_punt_bio  [blkcg_punt_bio]
+     73 root          0 tpm_dev_wq      [tpm_dev_wq]
+     74 root          0 ata_sff         [ata_sff]
+     75 root          0 md              [md]
+     76 root          0 edac-poller     [edac-poller]
+     77 root          0 devfreq_wq      [devfreq_wq]
+     78 root          0 watchdogd       [watchdogd]
+     80 root          0 kswapd0         [kswapd0]
+     81 root          0 ecryptfs-kthrea [ecryptfs-kthrea]
+     83 root          0 kthrotld        [kthrotld]
+     84 root          0 acpi_thermal_pm [acpi_thermal_pm]
+     85 root          0 khvcd           [khvcd]
+     86 root          0 scsi_eh_0       [scsi_eh_0]
+     87 root          0 scsi_tmf_0      [scsi_tmf_0]
+     88 root          0 scsi_eh_1       [scsi_eh_1]
+     89 root          0 scsi_tmf_1      [scsi_tmf_1]
+     91 root          0 vfio-irqfd-clea [vfio-irqfd-clea]
+     93 root          0 ipv6_addrconf   [ipv6_addrconf]
+    102 root          0 kstrp           [kstrp]
+    105 root          0 kworker/u3:0    [kworker/u3:0]
+    118 root          0 charger_manager [charger_manager]
+    152 root          0 kworker/0:1H-kb [kworker/0:1H-kblockd]
+    197 root          0 raid5wq         [raid5wq]
+    240 root          0 jbd2/vda1-8     [jbd2/vda1-8]
+    241 root          0 ext4-rsv-conver [ext4-rsv-conver]
+    276 root          0 hwrng           [hwrng]
+    316 root      70596 systemd-journal /lib/systemd/systemd-journald
+    338 root       2488 none            bpfilter_umh
+    367 root      20436 systemd-udevd   /lib/systemd/systemd-udevd
+    497 root          0 kaluad          [kaluad]
+    498 root          0 kmpath_rdacd    [kmpath_rdacd]
+    499 root          0 kmpathd         [kmpathd]
+    500 root          0 kmpath_handlerd [kmpath_handlerd]
+    501 root     280208 multipathd      /sbin/multipathd -d -s
+    514 root          0 loop1           [loop1]
+    517 root          0 loop2           [loop2]
+    520 root          0 loop3           [loop3]
+    521 root          0 loop4           [loop4]
+    539 systemd+  90888 systemd-timesyn /lib/systemd/systemd-timesyncd
+    600 systemd+  19080 systemd-network /lib/systemd/systemd-networkd
+    602 systemd+  25616 systemd-resolve /lib/systemd/systemd-resolved
+    637 root     237680 accounts-daemon /usr/lib/accountsservice/accounts-daemon
+    640 root       8540 cron            /usr/sbin/cron -f
+    641 message+   7988 dbus-daemon     /usr/bin/dbus-daemon --system --address=systemd: --nofork --nopidfile --systemd-activation --syslog-only
+    648 root      29868 networkd-dispat /usr/bin/python3 /usr/bin/networkd-dispatcher --run-startup-triggers
+    649 root     232732 polkitd         /usr/lib/policykit-1/polkitd --no-debug
+    650 syslog   224688 rsyslogd        /usr/sbin/rsyslogd -n -iNONE
+    656 root      17992 systemd-logind  /lib/systemd/systemd-logind
+    658 root     393268 udisksd         /usr/lib/udisks2/udisksd
+    659 daemon     4016 atd             /usr/sbin/atd -f
+    673 root       7572 agetty          /sbin/agetty -o -p -- \u --keep-baud 115200,38400,9600 hvc0 vt220
+    675 root       7572 agetty          /sbin/agetty -o -p -- \u --keep-baud 115200,38400,9600 ttyS0 vt220
+    678 root       6048 agetty          /sbin/agetty -o -p -- \u --noclear tty1 linux
+    702 root      12188 sshd            sshd: /usr/sbin/sshd -D [listener] 0 of 10-100 startups
+    705 root     315108 ModemManager    /usr/sbin/ModemManager
+    724 root     108148 unattended-upgr /usr/bin/python3 /usr/share/unattended-upgrades/unattended-upgrade-shutdown --wait-for-signal
+   1163 22glj1    19068 systemd         /lib/systemd/systemd --user
+   1164 22glj1   105484 (sd-pam)        (sd-pam)
+   1515 22glj1     7752 tmux: server    /usr/bin/tmux
+   1516 22glj1    10016 bash            -bash
+  69116 root          0 loop6           [loop6]
+ 119885 root          0 loop0           [loop0]
+ 156569 root     1849804 snapd          /usr/lib/snapd/snapd
+ 163959 root          0 loop5           [loop5]
+ 166392 root          0 kworker/0:2-eve [kworker/0:2-events]
+ 172253 root          0 kworker/u2:2-ev [kworker/u2:2-events_power_efficient]
+ 178998 root          0 kworker/u2:1-ev [kworker/u2:1-events_unbound]
+ 179032 root      14232 sshd            sshd: 22glj1 [priv]
+ 179119 22glj1    14368 sshd            sshd: 22glj1@pts/6
+ 179120 22glj1    10164 bash            -bash
+ 179725 root          0 kworker/u2:3-ev [kworker/u2:3-events_unbound]
+ 179737 root          0 kworker/0:0-eve [kworker/0:0-events]
+ 182760 root      14228 sshd            sshd: 22glj1 [priv]
+ 182834 22glj1    14552 sshd            sshd: 22glj1@notty
+ 182835 22glj1     2608 sh              sh
+ 182853 22glj1    32512 code-7d842fb85a /home/22glj1/.vscode-server/code-7d842fb85a0275a4a8e4d7e040d2625abbf7f084 command-shell --cli-data-dir /home/22glj1/.vscode-server/cli --parent-process-id 182835 --on-host=127.0.0.1 --on-port
+ 182881 22glj1     2608 sh              sh /home/22glj1/.vscode-server/cli/servers/Stable-7d842fb85a0275a4a8e4d7e040d2625abbf7f084/server/bin/code-server --connection-token=remotessh --accept-server-license-terms --start-server --enable-remote-auto-shutdown --socket-path=/tmp/code-c5b3fc20-dfd0-4133-8c39-710e6679d9bb
+ 182885 22glj1   11753716 node          /home/22glj1/.vscode-server/cli/servers/Stable-7d842fb85a0275a4a8e4d7e040d2625abbf7f084/server/node /home/22glj1/.vscode-server/cli/servers/Stable-7d842fb85a0275a4a8e4d7e040d2625abbf7f084/server/out/server-main.js --connection-token=remotessh --accept-server-license-terms --start-server --enable-remote-auto-shutdown --socket-path=/tmp/code-c5b3fc20-dfd0-4133-8c39-710e6679d9bb
+ 182923 22glj1   1261704 node           /home/22glj1/.vscode-server/cli/servers/Stable-7d842fb85a0275a4a8e4d7e040d2625abbf7f084/server/node /home/22glj1/.vscode-server/cli/servers/Stable-7d842fb85a0275a4a8e4d7e040d2625abbf7f084/server/out/bootstrap-fork --type=fileWatcher
+ 182944 22glj1   1163328 node           /home/22glj1/.vscode-server/cli/servers/Stable-7d842fb85a0275a4a8e4d7e040d2625abbf7f084/server/node /home/22glj1/.vscode-server/cli/servers/Stable-7d842fb85a0275a4a8e4d7e040d2625abbf7f084/server/out/bootstrap-fork --type=ptyHost --logsPath /home/22glj1/.vscode-server/data/logs/20251109T160245
+ 182980 22glj1    10164 bash            /bin/bash --init-file /home/22glj1/.vscode-server/cli/servers/Stable-7d842fb85a0275a4a8e4d7e040d2625abbf7f084/server/out/vs/workbench/contrib/terminal/common/scripts/shellIntegration-bash.sh
+ 183109 root          0 kworker/u2:0-ev [kworker/u2:0-events_power_efficient]
+ 183218 root      14224 sshd            sshd: 22glj1 [priv]
+ 183367 22glj1    14364 sshd            sshd: 22glj1@notty
+ 183368 22glj1     2608 sh              sh
+ 183386 22glj1    31000 code-7d842fb85a /home/22glj1/.vscode-server/code-7d842fb85a0275a4a8e4d7e040d2625abbf7f084 command-shell --cli-data-dir /home/22glj1/.vscode-server/cli --parent-process-id 183368 --on-host=127.0.0.1 --on-port
+ 183561 root          0 kworker/0:1     [kworker/0:1]
+ 186334 22glj1     7228 sleep           sleep 180
+ 186336 22glj1     7228 sleep           sleep 180
+ 186393 22glj1    10612 ps              ps -eo pid,user,vsz,comm,command

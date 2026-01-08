@@ -1,0 +1,347 @@
+showVSZ=no
+showComm=no
+showCommand=no
+showGroup=no
+    PID USER
+      1 root
+      2 root
+      3 root
+      4 root
+      6 root
+      8 root
+      9 root
+     10 root
+     11 root
+     12 root
+     14 root
+     15 root
+     16 root
+     17 root
+     18 root
+     19 root
+     20 root
+     21 root
+     22 root
+     23 root
+     24 root
+     70 root
+     71 root
+     72 root
+     73 root
+     74 root
+     75 root
+     76 root
+     77 root
+     78 root
+     80 root
+     81 root
+     83 root
+     84 root
+     85 root
+     86 root
+     87 root
+     88 root
+     89 root
+     91 root
+     93 root
+    102 root
+    105 root
+    118 root
+    152 root
+    197 root
+    240 root
+    241 root
+    276 root
+    316 root
+    338 root
+    367 root
+    497 root
+    498 root
+    499 root
+    500 root
+    501 root
+    514 root
+    517 root
+    520 root
+    521 root
+    539 systemd-timesync
+    600 systemd-network
+    602 systemd-resolve
+    637 root
+    640 root
+    641 messagebus
+    648 root
+    649 root
+    650 syslog
+    656 root
+    658 root
+    659 daemon
+    673 root
+    675 root
+    678 root
+    702 root
+    705 root
+    724 root
+   1163 22glj1
+   1164 22glj1
+   1515 22glj1
+   1516 22glj1
+  69116 root
+ 119885 root
+ 156569 root
+ 163959 root
+ 166392 root
+ 170940 root
+ 172253 root
+ 178998 root
+ 179032 root
+ 179119 22glj1
+ 179120 22glj1
+ 179134 root
+ 179257 22glj1
+ 179275 22glj1
+ 179302 22glj1
+ 179303 root
+ 179377 22glj1
+ 179378 22glj1
+ 179396 22glj1
+ 179423 22glj1
+ 179424 22glj1
+ 179428 22glj1
+ 179466 22glj1
+ 179480 22glj1
+ 179533 22glj1
+ 179725 root
+ 179737 root
+ 180000 22glj1
+ 180001 22glj1
+process dir is /proc/1
+process dir is /proc/10
+process dir is /proc/102
+process dir is /proc/105
+process dir is /proc/11
+process dir is /proc/1163
+process dir is /proc/1164
+process dir is /proc/118
+process dir is /proc/119885
+process dir is /proc/12
+process dir is /proc/14
+process dir is /proc/15
+process dir is /proc/1515
+process dir is /proc/1516
+process dir is /proc/152
+process dir is /proc/156569
+process dir is /proc/16
+process dir is /proc/163959
+process dir is /proc/166392
+process dir is /proc/17
+process dir is /proc/170940
+process dir is /proc/172253
+process dir is /proc/178998
+process dir is /proc/179032
+process dir is /proc/179119
+process dir is /proc/179120
+process dir is /proc/179134
+process dir is /proc/179257
+process dir is /proc/179275
+process dir is /proc/179302
+process dir is /proc/179303
+process dir is /proc/179377
+process dir is /proc/179378
+process dir is /proc/179396
+process dir is /proc/179423
+process dir is /proc/179424
+process dir is /proc/179428
+process dir is /proc/179466
+process dir is /proc/179480
+process dir is /proc/179533
+process dir is /proc/179725
+process dir is /proc/179737
+process dir is /proc/18
+process dir is /proc/180000
+process dir is /proc/19
+process dir is /proc/197
+process dir is /proc/2
+process dir is /proc/20
+process dir is /proc/21
+process dir is /proc/22
+process dir is /proc/23
+process dir is /proc/24
+process dir is /proc/240
+process dir is /proc/241
+process dir is /proc/276
+process dir is /proc/3
+process dir is /proc/316
+process dir is /proc/338
+process dir is /proc/367
+process dir is /proc/4
+process dir is /proc/497
+process dir is /proc/498
+process dir is /proc/499
+process dir is /proc/500
+process dir is /proc/501
+process dir is /proc/514
+process dir is /proc/517
+process dir is /proc/520
+process dir is /proc/521
+process dir is /proc/539
+process dir is /proc/6
+process dir is /proc/600
+process dir is /proc/602
+process dir is /proc/637
+process dir is /proc/640
+process dir is /proc/641
+process dir is /proc/648
+process dir is /proc/649
+process dir is /proc/650
+process dir is /proc/656
+process dir is /proc/658
+process dir is /proc/659
+process dir is /proc/673
+process dir is /proc/675
+process dir is /proc/678
+process dir is /proc/69116
+process dir is /proc/70
+process dir is /proc/702
+process dir is /proc/705
+process dir is /proc/71
+process dir is /proc/72
+process dir is /proc/724
+process dir is /proc/73
+process dir is /proc/74
+process dir is /proc/75
+process dir is /proc/76
+process dir is /proc/77
+process dir is /proc/78
+process dir is /proc/8
+process dir is /proc/80
+process dir is /proc/81
+process dir is /proc/83
+process dir is /proc/84
+process dir is /proc/85
+process dir is /proc/86
+process dir is /proc/87
+process dir is /proc/88
+process dir is /proc/89
+process dir is /proc/9
+process dir is /proc/91
+process dir is /proc/93
+93
+ipv6_addrconf
+0
+0
+0
+root
+root
+PID      COMMAND              USER         GROUP        VSZ       
+1        systemd              root         root         169600    
+2        kthreadd             root         root         0         
+3        rcu_gp               root         root         0         
+4        rcu_par_gp           root         root         0         
+6        kworker/0:0H-kblockd root         root         0         
+8        mm_percpu_wq         root         root         0         
+9        ksoftirqd/0          root         root         0         
+10       rcu_sched            root         root         0         
+11       migration/0          root         root         0         
+12       idle_inject/0        root         root         0         
+14       cpuhp/0              root         root         0         
+15       kdevtmpfs            root         root         0         
+16       netns                root         root         0         
+17       rcu_tasks_kthre      root         root         0         
+18       kauditd              root         root         0         
+19       khungtaskd           root         root         0         
+20       oom_reaper           root         root         0         
+21       writeback            root         root         0         
+22       kcompactd0           root         root         0         
+23       ksmd                 root         root         0         
+24       khugepaged           root         root         0         
+70       kintegrityd          root         root         0         
+71       kblockd              root         root         0         
+72       blkcg_punt_bio       root         root         0         
+73       tpm_dev_wq           root         root         0         
+74       ata_sff              root         root         0         
+75       md                   root         root         0         
+76       edac-poller          root         root         0         
+77       devfreq_wq           root         root         0         
+78       watchdogd            root         root         0         
+80       kswapd0              root         root         0         
+81       ecryptfs-kthrea      root         root         0         
+83       kthrotld             root         root         0         
+84       acpi_thermal_pm      root         root         0         
+85       khvcd                root         root         0         
+86       scsi_eh_0            root         root         0         
+87       scsi_tmf_0           root         root         0         
+88       scsi_eh_1            root         root         0         
+89       scsi_tmf_1           root         root         0         
+91       vfio-irqfd-clea      root         root         0         
+93       ipv6_addrconf        root         root         0         
+102      kstrp                root         root         0         
+105      kworker/u3:0         root         root         0         
+118      charger_manager      root         root         0         
+152      kworker/0:1H-kblockd root         root         0         
+197      raid5wq              root         root         0         
+240      jbd2/vda1-8          root         root         0         
+241      ext4-rsv-conver      root         root         0         
+276      hwrng                root         root         0         
+316      systemd-journal      root         root         70596     
+338      none                 root         root         2488      
+367      systemd-udevd        root         root         20436     
+497      kaluad               root         root         0         
+498      kmpath_rdacd         root         root         0         
+499      kmpathd              root         root         0         
+500      kmpath_handlerd      root         root         0         
+501      multipathd           root         root         280208    
+514      loop1                root         root         0         
+517      loop2                root         root         0         
+520      loop3                root         root         0         
+521      loop4                root         root         0         
+539      systemd-timesyn      systemd-timesync systemd-timesync 90888     
+600      systemd-network      systemd-network systemd-network 19080     
+602      systemd-resolve      systemd-resolve systemd-resolve 25616     
+637      accounts-daemon      root         root         237680    
+640      cron                 root         root         8540      
+641      dbus-daemon          messagebus   messagebus   7988      
+648      networkd-dispat      root         root         29868     
+649      polkitd              root         root         232732    
+650      rsyslogd             syslog       syslog       224688    
+656      systemd-logind       root         root         17992     
+658      udisksd              root         root         393268    
+659      atd                  root         root         4016      
+673      agetty               root         root         7572      
+675      agetty               root         root         7572      
+678      agetty               root         root         6048      
+702      sshd                 root         root         12188     
+705      ModemManager         root         root         315108    
+724      unattended-upgr      root         root         108148    
+1163     systemd              22glj1       sysops       19068     
+1164     (sd-pam)             22glj1       sysops       105484    
+1515     tmux: server         22glj1       sysops       7752      
+1516     bash                 22glj1       sysops       10016     
+69116    loop6                root         root         0         
+119885   loop0                root         root         0         
+156569   snapd                root         root         1849804   
+163959   loop5                root         root         0         
+166392   kworker/0:2-events   root         root         0         
+170940   kworker/u2:0-events_unbound root         root         0         
+172253   kworker/u2:2-events_power_efficient root         root         0         
+178998   kworker/u2:1-events_power_efficient root         root         0         
+179032   sshd                 root         root         14232     
+179119   sshd                 22glj1       sysops       14368     
+179120   bash                 22glj1       sysops       10164     
+179134   kworker/0:1-events   root         root         0         
+179257   sh                   22glj1       sysops       2608      
+179275   code-7d842fb85a      22glj1       sysops       30968     
+179302   sleep                22glj1       sysops       7228      
+179303   sshd                 root         root         14228     
+179377   sshd                 22glj1       sysops       14956     
+179378   sh                   22glj1       sysops       2608      
+179396   code-7d842fb85a      22glj1       sysops       32468     
+179423   sleep                22glj1       sysops       7228      
+179424   sh                   22glj1       sysops       2608      
+179428   node                 22glj1       sysops       11753604  
+179466   node                 22glj1       sysops       1261680   
+179480   node                 22glj1       sysops       1220652   
+179533   bash                 22glj1       sysops       10164     
+179725   kworker/u2:3         root         root         0         
+179737   kworker/0:0-events   root         root         0         
+180000   ps.sh                22glj1       sysops       8748      

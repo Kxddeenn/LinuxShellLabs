@@ -1,0 +1,37 @@
+=============================
+DOCUMENTATION (3.0 marks total)
+=============================
+Problem statement concise and accurate — Score: 1.0 / 1.0
+Chain described (module_init → proc_create → open/single_open → show/seq_read → exit/cleanup) — Score: 0 / 1.0 — Comments: Didn't mention the chain
+Contents of read function explained (name, PID/PPID, state, UIDs/GIDs) — Score: 1.0 / 1.0
+
+==================
+CODE (3.0 marks total)
+==================
+Chain correctness (init/create, open→single_open→show, seq_read/lseek/release mapped, cleanup) — Score: 1.5 / 1.5
+Read solution contents (fields printed, labels, correctness of state mapping, UID/GID handling) — Score: 1.5 / 1.5
+
+=================================
+CLARITY / STYLE (2.0 marks total)
+=================================
+Formatting (indentation, comments) — Score: 0.75 / 1.0 — Comments: Make sure your comments add value to the reader, not just pointing out something self explanatory
+Clarity of printed output (labels, grouping, readability of /proc output) — Score: 1.0 / 1.0
+
+====================
+TESTING (2.0 marks total)
+====================
+Ran as two accounts (e.g., two NetIDs or NetID + root) — Score: 1.0 / 1.0
+Used two commands (e.g., cat & dd / cat & more) — Score: 0 / 0.5 — Comments: Only used 1 command(cat)
+Differences described — Score: 0.15 / 0.5 — Comments: Didn't explain why some of the values were different for differnt users, and why some remained the same. Also, didn't have a second command to compare to cat (dd or more)
+
+Read the requirments for the testing section more carefully in the following labs
+
+=====
+TOTALS
+=========
+Documentation: 2.0 / 3.0
+Code:          3.0 / 3.0
+Clarity:       1.75 / 2.0
+Testing:       1.15 / 2.0
+--------------------------------
+FINAL MARK:    7.9/ 10.0

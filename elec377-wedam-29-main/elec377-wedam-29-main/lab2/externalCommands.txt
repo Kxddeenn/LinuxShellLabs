@@ -1,0 +1,34 @@
+Script started on 2025-10-06 14:24:58-04:00 [TERM="xterm-256color" TTY="/dev/pts/5" COLUMNS="141" LINES="16"]
+]0;22glj1@elec377-wedam-29: ~/elec377-wedam-29/lab2[01;32m22glj1@elec377-wedam-29[00m:[01;34m~/elec377-wedam-29/lab2[00m$ ./shell
+%> ./hello
+1
+0: ./hello
+1: (nil)
+Hello 22glj1
+%> hello
+1
+0: hello
+1: (nil)
+Hello 22glj1
+%> ./ hello        hello world
+2
+0: ./hello
+1: world
+2: (nil)
+Hello 22glj1
+%> ,.  god odbye
+1
+0: goodbye
+1: (nil)
+Could not find external command%> exit
+1
+0: exit
+1: (nil)
+%> exit
+1
+0: exit
+1: (nil)
+]0;22glj1@elec377-wedam-29: ~/elec377-wedam-29/lab2[01;32m22glj1@elec377-wedam-29[00m:[01;34m~/elec377-wedam-29/lab2[00m$ exit
+exit
+
+Script done on 2025-10-06 14:25:47-04:00 [COMMAND_EXIT_CODE="0"]

@@ -1,0 +1,223 @@
+arch_status
+attr
+autogroup
+auxv
+cgroup
+clear_refs
+cmdline
+comm
+coredump_filter
+cpuset
+cwd
+environ
+exe
+fd
+fdinfo
+gid_map
+io
+limits
+loginuid
+map_files
+maps
+mem
+mountinfo
+mounts
+mountstats
+net
+ns
+numa_maps
+oom_adj
+oom_score
+oom_score_adj
+pagemap
+patch_state
+personality
+projid_map
+root
+sched
+schedstat
+sessionid
+setgroups
+smaps
+smaps_rollup
+stack
+stat
+statm
+status
+syscall
+task
+timers
+timerslack_ns
+uid_map
+wchan
+Name:	systemd
+Umask:	0000
+State:	S (sleeping)
+Tgid:	1
+Ngid:	0
+Pid:	1
+PPid:	0
+TracerPid:	0
+Uid:	0	0	0	0
+Gid:	0	0	0	0
+FDSize:	128
+Groups:	 
+NStgid:	1
+NSpid:	1
+NSpgid:	1
+NSsid:	1
+VmPeak:	  233712 kB
+VmSize:	  169600 kB
+VmLck:	       0 kB
+VmPin:	       0 kB
+VmHWM:	   11228 kB
+VmRSS:	    8408 kB
+RssAnon:	    4552 kB
+RssFile:	    3856 kB
+RssShmem:	       0 kB
+VmData:	   19860 kB
+VmStk:	    1036 kB
+VmExe:	     964 kB
+VmLib:	    9356 kB
+VmPTE:	      92 kB
+VmSwap:	       0 kB
+HugetlbPages:	       0 kB
+CoreDumping:	0
+THP_enabled:	1
+Threads:	1
+SigQ:	0/3722
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	7be3c0fe28014a03
+SigIgn:	0000000000001000
+SigCgt:	00000001800004ec
+CapInh:	0000000000000000
+CapPrm:	0000003fffffffff
+CapEff:	0000003fffffffff
+CapBnd:	0000003fffffffff
+CapAmb:	0000000000000000
+NoNewPrivs:	0
+Seccomp:	0
+Speculation_Store_Bypass:	vulnerable
+Cpus_allowed:	1
+Cpus_allowed_list:	0
+Mems_allowed:	00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000001
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	377740
+nonvoluntary_ctxt_switches:	29743
+VmSize:	  169600 kB
+/sbin/init 1
+systemd
+0
+0
+169600
+root
+root
+PID      COMMAND              USER         GROUP        VSZ       
+1        systemd              root         root         169600    
+2        kthreadd             root         root         0         
+3        rcu_gp               root         root         0         
+4        rcu_par_gp           root         root         0         
+6        kworker/0:0H-kblockd root         root         0         
+8        mm_percpu_wq         root         root         0         
+9        ksoftirqd/0          root         root         0         
+10       rcu_sched            root         root         0         
+11       migration/0          root         root         0         
+12       idle_inject/0        root         root         0         
+14       cpuhp/0              root         root         0         
+15       kdevtmpfs            root         root         0         
+16       netns                root         root         0         
+17       rcu_tasks_kthre      root         root         0         
+18       kauditd              root         root         0         
+19       khungtaskd           root         root         0         
+20       oom_reaper           root         root         0         
+21       writeback            root         root         0         
+22       kcompactd0           root         root         0         
+23       ksmd                 root         root         0         
+24       khugepaged           root         root         0         
+70       kintegrityd          root         root         0         
+71       kblockd              root         root         0         
+72       blkcg_punt_bio       root         root         0         
+73       tpm_dev_wq           root         root         0         
+74       ata_sff              root         root         0         
+75       md                   root         root         0         
+76       edac-poller          root         root         0         
+77       devfreq_wq           root         root         0         
+78       watchdogd            root         root         0         
+80       kswapd0              root         root         0         
+81       ecryptfs-kthrea      root         root         0         
+83       kthrotld             root         root         0         
+84       acpi_thermal_pm      root         root         0         
+85       khvcd                root         root         0         
+86       scsi_eh_0            root         root         0         
+87       scsi_tmf_0           root         root         0         
+88       scsi_eh_1            root         root         0         
+89       scsi_tmf_1           root         root         0         
+91       vfio-irqfd-clea      root         root         0         
+93       ipv6_addrconf        root         root         0         
+102      kstrp                root         root         0         
+105      kworker/u3:0         root         root         0         
+118      charger_manager      root         root         0         
+152      kworker/0:1H-kblockd root         root         0         
+197      raid5wq              root         root         0         
+240      jbd2/vda1-8          root         root         0         
+241      ext4-rsv-conver      root         root         0         
+276      hwrng                root         root         0         
+316      systemd-journal      root         root         78788     
+338      none                 root         root         2488      
+367      systemd-udevd        root         root         20436     
+497      kaluad               root         root         0         
+498      kmpath_rdacd         root         root         0         
+499      kmpathd              root         root         0         
+500      kmpath_handlerd      root         root         0         
+501      multipathd           root         root         280208    
+514      loop1                root         root         0         
+517      loop2                root         root         0         
+520      loop3                root         root         0         
+521      loop4                root         root         0         
+539      systemd-timesyn      systemd-timesync systemd-timesync 90888     
+600      systemd-network      systemd-network systemd-network 19080     
+602      systemd-resolve      systemd-resolve systemd-resolve 25616     
+637      accounts-daemon      root         root         237680    
+640      cron                 root         root         8540      
+641      dbus-daemon          messagebus   messagebus   7988      
+648      networkd-dispat      root         root         29868     
+649      polkitd              root         root         232732    
+650      rsyslogd             syslog       syslog       224688    
+656      systemd-logind       root         root         17992     
+658      udisksd              root         root         393268    
+659      atd                  root         root         4016      
+673      agetty               root         root         7572      
+675      agetty               root         root         7572      
+678      agetty               root         root         6048      
+702      sshd                 root         root         12188     
+705      ModemManager         root         root         315108    
+724      unattended-upgr      root         root         108148    
+1163     systemd              22glj1       sysops       19068     
+1164     (sd-pam)             22glj1       sysops       105484    
+1515     tmux: server         22glj1       sysops       7752      
+1516     bash                 22glj1       sysops       10016     
+69116    loop6                root         root         0         
+119885   loop0                root         root         0         
+156569   snapd                root         root         1849804   
+163959   loop5                root         root         0         
+179032   sshd                 root         root         14232     
+179119   sshd                 22glj1       sysops       14368     
+179120   bash                 22glj1       sysops       10164     
+179737   kworker/0:0-events   root         root         0         
+183109   kworker/u2:0-events_power_efficient root         root         0         
+187054   kworker/u2:3-events_freezable_power_ root         root         0         
+190558   kworker/0:2-events   root         root         0         
+200726   kworker/u2:2-events_unbound root         root         0         
+200867   sshd                 root         root         14232     
+200941   sshd                 22glj1       sysops       14648     
+200942   sh                   22glj1       sysops       2608      
+200960   code-7d842fb85a      22glj1       sysops       32464     
+200988   sh                   22glj1       sysops       2608      
+200992   node                 22glj1       sysops       11756076  
+201029   node                 22glj1       sysops       1261704   
+201045   node                 22glj1       sysops       1154860   
+201099   bash                 22glj1       sysops       10164     
+201185   kworker/0:1-events   root         root         0         
+201286   sleep                22glj1       sysops       7228      
+203816   ps.sh                22glj1       sysops       8748      

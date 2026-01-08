@@ -1,0 +1,114 @@
+    PID USER        VSZ COMMAND                     GROUP
+      1 root     169600 /sbin/init                  root
+      2 root          0 [kthreadd]                  root
+      3 root          0 [rcu_gp]                    root
+      4 root          0 [rcu_par_gp]                root
+      6 root          0 [kworker/0:0H-kblockd]      root
+      8 root          0 [mm_percpu_wq]              root
+      9 root          0 [ksoftirqd/0]               root
+     10 root          0 [rcu_sched]                 root
+     11 root          0 [migration/0]               root
+     12 root          0 [idle_inject/0]             root
+     14 root          0 [cpuhp/0]                   root
+     15 root          0 [kdevtmpfs]                 root
+     16 root          0 [netns]                     root
+     17 root          0 [rcu_tasks_kthre]           root
+     18 root          0 [kauditd]                   root
+     19 root          0 [khungtaskd]                root
+     20 root          0 [oom_reaper]                root
+     21 root          0 [writeback]                 root
+     22 root          0 [kcompactd0]                root
+     23 root          0 [ksmd]                      root
+     24 root          0 [khugepaged]                root
+     70 root          0 [kintegrityd]               root
+     71 root          0 [kblockd]                   root
+     72 root          0 [blkcg_punt_bio]            root
+     73 root          0 [tpm_dev_wq]                root
+     74 root          0 [ata_sff]                   root
+     75 root          0 [md]                        root
+     76 root          0 [edac-poller]               root
+     77 root          0 [devfreq_wq]                root
+     78 root          0 [watchdogd]                 root
+     80 root          0 [kswapd0]                   root
+     81 root          0 [ecryptfs-kthrea]           root
+     83 root          0 [kthrotld]                  root
+     84 root          0 [acpi_thermal_pm]           root
+     85 root          0 [khvcd]                     root
+     86 root          0 [scsi_eh_0]                 root
+     87 root          0 [scsi_tmf_0]                root
+     88 root          0 [scsi_eh_1]                 root
+     89 root          0 [scsi_tmf_1]                root
+     91 root          0 [vfio-irqfd-clea]           root
+     93 root          0 [ipv6_addrconf]             root
+    102 root          0 [kstrp]                     root
+    105 root          0 [kworker/u3:0]              root
+    118 root          0 [charger_manager]           root
+    152 root          0 [kworker/0:1H-kblockd]      root
+    197 root          0 [raid5wq]                   root
+    240 root          0 [jbd2/vda1-8]               root
+    241 root          0 [ext4-rsv-conver]           root
+    276 root          0 [hwrng]                     root
+    316 root      78788 /lib/systemd/systemd-journa root
+    338 root       2488 bpfilter_umh                root
+    367 root      20436 /lib/systemd/systemd-udevd  root
+    497 root          0 [kaluad]                    root
+    498 root          0 [kmpath_rdacd]              root
+    499 root          0 [kmpathd]                   root
+    500 root          0 [kmpath_handlerd]           root
+    501 root     280208 /sbin/multipathd -d -s      root
+    514 root          0 [loop1]                     root
+    517 root          0 [loop2]                     root
+    520 root          0 [loop3]                     root
+    521 root          0 [loop4]                     root
+    539 systemd+  90888 /lib/systemd/systemd-timesy systemd-timesync
+    600 systemd+  19080 /lib/systemd/systemd-networ systemd-network
+    602 systemd+  25616 /lib/systemd/systemd-resolv systemd-resolve
+    637 root     237680 /usr/lib/accountsservice/ac root
+    640 root       8540 /usr/sbin/cron -f           root
+    641 message+   7988 /usr/bin/dbus-daemon --syst messagebus
+    648 root      29868 /usr/bin/python3 /usr/bin/n root
+    649 root     232732 /usr/lib/policykit-1/polkit root
+    650 syslog   224688 /usr/sbin/rsyslogd -n -iNON syslog
+    656 root      17992 /lib/systemd/systemd-logind root
+    658 root     393268 /usr/lib/udisks2/udisksd    root
+    659 daemon     4016 /usr/sbin/atd -f            daemon
+    673 root       7572 /sbin/agetty -o -p -- \u -- root
+    675 root       7572 /sbin/agetty -o -p -- \u -- root
+    678 root       6048 /sbin/agetty -o -p -- \u -- root
+    702 root      12188 sshd: /usr/sbin/sshd -D [li root
+    705 root     315108 /usr/sbin/ModemManager      root
+    724 root     108148 /usr/bin/python3 /usr/share root
+   1163 22glj1    19068 /lib/systemd/systemd --user sysops
+   1164 22glj1   105484 (sd-pam)                    sysops
+   1515 22glj1     7752 /usr/bin/tmux               sysops
+   1516 22glj1    10016 -bash                       sysops
+  69116 root          0 [loop6]                     root
+ 119885 root          0 [loop0]                     root
+ 156569 root     1849804 /usr/lib/snapd/snapd       root
+ 163959 root          0 [loop5]                     root
+ 166392 root          0 [kworker/0:2-events]        root
+ 172253 root          0 [kworker/u2:2-events_power_ root
+ 178998 root          0 [kworker/u2:1-events_power_ root
+ 179032 root      14232 sshd: 22glj1 [priv]         root
+ 179119 22glj1    14368 sshd: 22glj1@pts/6          sysops
+ 179120 22glj1    10164 -bash                       sysops
+ 179737 root          0 [kworker/0:0-events]        root
+ 183109 root          0 [kworker/u2:0-events_power_ root
+ 186610 root      14232 sshd: 22glj1 [priv]         root
+ 186684 22glj1    14768 sshd: 22glj1@notty          sysops
+ 186685 22glj1     2608 sh                          sysops
+ 186703 22glj1    33340 /home/22glj1/.vscode-server sysops
+ 186725 22glj1     2608 sh /home/22glj1/.vscode-ser sysops
+ 186729 22glj1   11759040 /home/22glj1/.vscode-server sysops
+ 186766 22glj1   1261704 /home/22glj1/.vscode-server sysops
+ 186782 22glj1   1154604 /home/22glj1/.vscode-server sysops
+ 186833 22glj1    10164 /bin/bash --init-file /home sysops
+ 186910 root      14228 sshd: 22glj1 [priv]         root
+ 186912 root          0 [kworker/0:1-cgroup_destroy root
+ 187002 22glj1    14368 sshd: 22glj1@notty          sysops
+ 187003 22glj1     2608 sh                          sysops
+ 187021 22glj1    30980 /home/22glj1/.vscode-server sysops
+ 187053 22glj1     7228 sleep 180                   sysops
+ 187054 root          0 [kworker/u2:3]              root
+ 187207 22glj1     7228 sleep 180                   sysops
+ 187259 22glj1    10832 ps -eo pid,user,vsz,command sysops

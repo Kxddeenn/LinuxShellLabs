@@ -1,0 +1,6 @@
+3/3 Documentation of the problem
+3/3 Code solution
+2/2 Clarity of code
+2/2 Testing
+
+10/10 Great work, Next time the testing document could be orginized a bit more (headings and such) but besides that great job. 

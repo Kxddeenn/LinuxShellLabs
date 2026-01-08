@@ -1,0 +1,43 @@
+Script started on 2025-10-06 14:13:39-04:00 [TERM="xterm-256color" TTY="/dev/pts/5" COLUMNS="141" LINES="16"]
+]0;22glj1@elec377-wedam-29: ~/elec377-wedam-29/lab2[01;32m22glj1@elec377-wedam-29[00m:[01;34m~/elec377-wedam-29/lab2[00m$ ./shell
+%> pwd
+1
+0: pwd
+1: (nil)
+/home/22glj1/elec377-wedam-29/lab2
+%> ls
+1
+0: ls
+1: (nil)
+hello.c
+Makefile
+internalCommands.txt
+shell.c
+shell
+hello
+%> ls -a
+2
+0: ls
+1: -a
+2: (nil)
+.
+hello.c
+..
+Makefile
+internalCommands.txt
+shell.c
+shell
+hello
+%> ls -s
+2
+0: ls
+1: -s
+2: (nil)
+Not a valid argument.%> exit
+1
+0: exit
+1: (nil)
+]0;22glj1@elec377-wedam-29: ~/elec377-wedam-29/lab2[01;32m22glj1@elec377-wedam-29[00m:[01;34m~/elec377-wedam-29/lab2[00m$ exit
+exit
+
+Script done on 2025-10-06 14:15:16-04:00 [COMMAND_EXIT_CODE="0"]
